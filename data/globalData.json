@@ -1,77 +1,46 @@
 {
   "enable_development_mode": false,
-  "company_name": "Tyska Alexander Orthodontics",
-  "domain": "taortho.com",
-  "email": "info@mandtortho.com",
+  "company_name": "Aloha Orthodontics",
+  "domain": "alohabraces.us",
+  "email": "info@alohabraces.us",
   "phone": {
-    "number": "(716) 759-8323",
-    "href": "tel:+17167598323",
-    "aria": "7 1 6, 7 5 9, 8 3 2 3"
+    "number": "(804) 746-7720",
+    "href": "tel:+18047467720",
+    "aria": "8 0 4, 7 4 6, 7 7 2 0"
   },
   "location": [
     {
-      "title": "Clarence Office",
+      "title": "",
       "address": {
-        "street": "9650 Main Street",
+        "street": "8266 Jupiter Drive",
         "suite": "",
-        "city_state": "Clarence, NY 14031",
+        "city_state": "Mechanicsville, VA 23116",
         "coordinates": {
-          "longitude": "-78.6314355",
-          "latitude": "42.9736638"
+          "longitude": "-77.38779",
+          "latitude": "37.65842"
         }
       },
       "phone": {
-        "number": "(716) 759-8323",
-        "href": "tel:+17167598323"
+        "number": "(804) 746-7720",
+        "href": "tel:+18047467720"
       },
-      "email": "info@mandtortho.com",
+      "email": "info@alohabraces.us",
       "hours": [
         {
-          "day": "Monday",
-          "time": "8:30 am \t6:30 pm"
+          "day": "Mon - Wed",
+          "time": "7:30 a.m. - 5:30 p.m."
         },
         {
-          "day": "Tuesday",
-          "time": "8:30 am \t6:30 pm"
+          "day": "Thu",
+          "time": "7:30 a.m. - 12:30 p.m."
         },
         {
-          "day": "Wednesday",
-          "time": "8:00 am \t11:30 am"
-        },
-        {
-          "day": "Thursday",
-          "time": "8:00 am \t6:00 pm"
-        },
-        {
-          "day": "Friday",
-          "time": "8:00 am \t11:30 am"
+          "day": "Fri",
+          "time": "Closed"
         }
       ],
       "directions_link": {
-        "href": "https://www.google.com/maps/search/?api=1&query=9650+Main+St+Clarence+NY+14031",
-        "label": "Get Directions"
-      },
-      "special_note": ""
-    },
-    {
-      "title": "Tonawanda Office",
-      "address": {
-        "street": "1077 Delaware Rd",
-        "suite": "",
-        "city_state": "Tonawanda, NY 14223",
-        "coordinates": {
-          "longitude": "-78.8730228",
-          "latitude": "42.9901241"
-        }
-      },
-      "phone": {
-        "number": "(716) 875-0405",
-        "href": "tel:+17168750405"
-      },
-      "email": "info@mandtortho.com",
-      "hours": [],
-      "directions_link": {
-        "href": "https://www.google.com/maps/search/?api=1&query=1077+Delaware+Rd+Tonawanda+NY+14223",
+        "href": "https://www.google.com/maps/search/?api=1&query=8266+Jupiter+Drive+Mechanicsville+VA+23116",
         "label": "Get Directions"
       },
       "special_note": ""
@@ -94,28 +63,28 @@
     "content_alignment": "right",
     "links": [
       {
-        "icon": "tooth-two-v1",
-        "text": "9650 Main Street, Clarence, NY 14031",
-        "href": "https://www.google.com/maps/search/?api=1&query=9650+Main+St+Clarence+NY+14031",
-        "label": "View 9650 Main Street, Clarence, NY 14031 on google maps",
+        "icon": "tooth-two-v2",
+        "text": "8266 Jupiter Drive, Mechanicsville, VA 23116",
+        "href": "https://www.google.com/maps/search/?api=1&query=8266+Jupiter+Drive+Mechanicsville+VA+23116",
+        "label": "View 8266 Jupiter Drive, Mechanicsville, VA 23116 on Google Maps",
         "new_window": true
       },
       {
         "icon": "phone",
-        "text": "(716) 759-8323",
-        "href": "tel:+17167598323",
-        "label": "Call 7 1 6. 7 5 9. 8 3 2 3.",
+        "text": "(804) 746-7720",
+        "href": "tel:+18047467720",
+        "label": "Call 8 0 4. 7 4 6. 7 7 2 0.",
         "new_window": false
       }
     ],
     "announcement": {
       "icon": "tooth-two-v2",
-      "label": "",
-      "text": "",
-      "mobile_text": "",
+      "label": "COVID 19 Update",
+      "text": "Click here for our latest patient safety updates and office procedures.",
+      "mobile_text": "COVID 19 Update",
       "modal": {
-        "title": "",
-        "text": ""
+        "title": "COVID 19 Update",
+        "text": "<p>We are committed to the safety of our patients and team. If you have questions about current safety protocols, please call the office at (804) 746-7720 or use our contact form.</p>"
       }
     }
   },
@@ -132,7 +101,7 @@
           "path": "/contact",
           "hash": "#form",
           "external": false,
-          "include_icon": true,
+          "include_icon": false,
           "icon": "tooth-two-v2",
           "color": "primary"
         }
@@ -150,20 +119,24 @@
   "footer": {
     "social_media": [
       {
-        "href": "https://www.youtube.com/channel/UC1pgQhnbNQ7Mf0xFm_2KF-g",
-        "icon": "youtube"
+        "href": "https://www.facebook.com/pages/Aloha-Orthodontics/216979199008",
+        "icon": "facebook"
+      },
+      {
+        "href": "http://instagram.com/alohabraces/",
+        "icon": "instagram"
       }
     ],
     "add_border": false
   },
   "enable_popup": false,
   "popup": {
-    "title": "",
+    "title": "Welcome to Aloha Orthodontics",
     "text": "",
     "image": {
-      "src": "",
+      "src": "https://www.alohabraces.us/resourcefiles/other/logo2025.png",
       "webp": "",
-      "alt": "",
+      "alt": "Aloha Orthodontics logo",
       "aria_hidden": false,
       "bgColor": "",
       "imageBackground": false,
@@ -171,7 +144,9 @@
       "objectPosition": "",
       "forceAlt": "",
       "loading_mask": "",
-      "image_selection_hints": null
+      "image_selection_hints": {
+        "context_category": "About Hero"
+      }
     }
   }
 }
